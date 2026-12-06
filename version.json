@@ -1,8 +1,8 @@
 {
-  "versionCode": 280,
-  "versionName": "1.16.207",
-  "downloadUrl": "https://raw.githubusercontent.com/HazMat77/binge-hazmat/main/BingeHazmat-1.16.207-universal.apk",
+  "versionCode": 281,
+  "versionName": "1.16.208",
+  "downloadUrl": "https://raw.githubusercontent.com/HazMat77/binge-hazmat/main/BingeHazmat-1.16.208-universal.apk",
   "downloadUrlArm64": "",
   "downloadUrlArm32": "",
-  "releaseNotes": "1.16.207 - Movies and episodes now start the best link by themselves. Press Back in the player to land on the list of links and pick another."
+  "releaseNotes": "1.16.208 - New Episodes and Browse New Shows rows added to TV Shows. Movies and episodes start the best link by themselves; press Back in the player to land on the list of links."
 }
