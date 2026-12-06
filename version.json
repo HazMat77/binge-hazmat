@@ -1,8 +1,8 @@
 {
-  "versionCode": 279,
-  "versionName": "1.16.206",
-  "downloadUrl": "https://raw.githubusercontent.com/HazMat77/binge-hazmat/main/BingeHazmat-1.16.206-universal.apk",
+  "versionCode": 280,
+  "versionName": "1.16.207",
+  "downloadUrl": "https://raw.githubusercontent.com/HazMat77/binge-hazmat/main/BingeHazmat-1.16.207-universal.apk",
   "downloadUrlArm64": "",
   "downloadUrlArm32": "",
-  "releaseNotes": "AllDebrid links that were already unlocked now play."
+  "releaseNotes": "1.16.207 - Movies and episodes now start the best link by themselves. Press Back in the player to land on the list of links and pick another."
 }
